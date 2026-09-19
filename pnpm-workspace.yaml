@@ -1,0 +1,6 @@
+allowBuilds:
+  # better-sqlite3 是原生模块,需要运行编译脚本才能使用
+  better-sqlite3: true
+  # 以下两个是脚手架默认禁用的,保持关闭
+  sharp: false
+  unrs-resolver: false
